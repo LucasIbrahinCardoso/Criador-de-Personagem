@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Mostrador de Personagem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Ficha do Personagem</h1>
+        
+        <div id="ficha" class="card">
+            <h2 id="nome-personagem">Carregando...</h2>
+
+            <div class="stats">
+                <p><strong>Pontos Totais:</strong> <span id="pontos-totais">0</span></p>
+                <p><strong>Pontos Gastos:</strong> <span id="pontos-gastos">0</span></p>
+                <p class="destaque"><strong>Pontos Restantes:</strong> <span id="pontos-restantes">0</span></p>
+            </div>
+
+            <div class="listas">
+                <h3>Habilidades (Skills)</h3>
+                <ul id="lista-skills"></ul>
+
+                <h3>Traços (Traits)</h3>
+                <ul id="lista-traits"></ul>
+            </div>
+        </div>
+
+        <button onclick="carregarPersonagem()">Atualizar Ficha</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
