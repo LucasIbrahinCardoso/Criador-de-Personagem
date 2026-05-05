@@ -3,7 +3,7 @@ from sqlalchemy.ext.declarative import declarative_base
 from sqlalchemy.orm import sessionmaker
 
 
-SQLALCHEMY_DATABASE_URL = "mysql+pymysql://root:senhaerrada@localhost:3306/rpg_db"
+SQLALCHEMY_DATABASE_URL = "mysql+pymysql://root:Munic1pio!@localhost:3306/rpg_db"
 
 
 engine = create_engine(SQLALCHEMY_DATABASE_URL)

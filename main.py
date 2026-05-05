@@ -4,6 +4,7 @@ import database
 from logic import PersonagemBase, Skill, Trait
 import models
 from database import engine
+from fastapi.responses import HTMLResponse
 
 
 
@@ -72,3 +73,8 @@ def ver_personagem():
         "Características" : [trait.nome for trait in o_coiso.traits]
     }
 
+
+@app.get("/", response_class=HTMLResponse)
+def pag_inicial():
+    with open("static/hub.html", encoding="UTF-8") as hub:
+        return hub.read()
